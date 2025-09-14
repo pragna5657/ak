@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Krishna Sagala - Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --bg-color: #000000;
+            --text-color: #ffffff;
+            --primary-color: #ffc107;
+            --secondary-color: #ffd700;
+            --card-bg: #1a1a1a;
+            --border-color: #333333;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0;
+            color: var(--primary-color);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            margin-top: 5px;
+            color: var(--text-color);
+        }
+
+        .section {
+            padding: 50px 20px;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--secondary-color);
+            position: relative;
+        }
+
+        .section h2::after {
+            content: '';
+            width: 50px;
+            height: 3px;
+            background: var(--secondary-color);
+            display: block;
+            margin: 10px auto 0;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .project-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+        
+        /* Skills section styling */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill-group {
+            background: var(--border-color);
+            border-radius: 8px;
+            padding: 15px 20px;
+        }
+        
+        .skill-group h4 {
+            margin: 0 0 10px 0;
+            color: var(--secondary-color);
+        }
+
+        .skill-group ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .skill-group li {
+            margin-bottom: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 2px solid var(--border-color);
+            margin-top: 50px;
+        }
+
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info a:hover {
+            color: var(--secondary-color);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .section h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Ajay Krishna Sagala</h1>
+            <p>St louis city, MO 63121 | +1 314-439-6100 | <a href="mailto:ajaykrishnasagala@gmail.com">ajaykrishnasagala@gmail.com</a></p>
+        </header>
+
+        <section id="about" class="section">
+            <h2>About</h2>
+            <div class="card">
+                <p>IT Management graduate with a unique background in a core engineering discipline, complemented by advanced Python training. Brings a highly analytical, process-oriented approach to developing software solutions and managing technology projects. Skilled at translating complex problems into strategic, operational plans. Expertise lies in applying a methodical, analytical approach to software design and problem-solving, ensuring robust and scalable technological outcomes.</p>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2>Education</h2>
+            <div class="card">
+                <h3>Webster University</h3>
+                <p><strong>MS, Information Technology Management</strong> | Aug 2023 - May 2025</p>
+                <ul>
+                    <li>IT Strategy & Governance</li>
+                    <li>IT Project Management (Agile/Waterfall)</li>
+                    <li>Systems Analysis & Design</li>
+                    <li>Information Security Management</li>
+                    <li>Financial Analysis for IT</li>
+                    <li>Database Management & SQL</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Harsha Training Academy</h3>
+                <p><strong>Complementary Technical Training</strong> | June 2023</p>
+                <ul>
+                    <li>**Programming Languages:** Python (Proficient), SQL, JavaScript</li>
+                    <li>**Frameworks & Libraries:** Django, Flask, Pandas, NumPy</li>
+                    <li>**Concepts:** Object-Oriented Programming (OOP), Data Structures, Algorithms, REST APIs, Relational Databases</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="certifications" class="section">
+            <h2>Certifications & Awards</h2>
+            <div class="card">
+                <ul>
+                    <li>**Data Analyst:** Certified by Tableau (Tableau Desktop Certified Professional)</li>
+                    <li>**AWS Certified Cloud Practitioner**</li>
+                    <li>**Google Certified Project Manager**</li>
+                    <li>**Master of Information Technology Management (MITM) Top Graduate Award**</li>
+                </ul>
+            </div>
+        </section>
